@@ -45,14 +45,96 @@ patient_id|true|string|病患id
 	    "issures": {
 	      "illness": [
 	        {
-	          "visit_interval": 4,
-	          "latest_visit_date": 1439481600,
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
+	          "patient_id": 1,
+	          "issure_id": 8,
+	          "issure_category": "stroke",
+	          "visit_count": 100,
+	          "patient_name": "zhangsan",
+	          "latest_interval_decide_date": 1439654400
+	        },
+	        {
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
+	          "patient_id": 1,
+	          "issure_id": 9,
+	          "issure_category": "heart",
+	          "visit_count": 100,
+	          "patient_name": "zhangsan",
+	          "latest_interval_decide_date": 1439654400
+	        },
+	        {
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
 	          "patient_id": 1,
 	          "issure_id": 10,
 	          "issure_category": "ckd",
-	          "visit_count": 3,
+	          "visit_count": 100,
 	          "patient_name": "zhangsan",
-	          "latest_interval_decide_date": 1439481600
+	          "latest_interval_decide_date": 1439654400
+	        },
+	        {
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
+	          "patient_id": 1,
+	          "issure_id": 11,
+	          "issure_category": "copd",
+	          "visit_count": 100,
+	          "patient_name": "zhangsan",
+	          "latest_interval_decide_date": 1439654400
+	        },
+	        {
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
+	          "patient_id": 1,
+	          "issure_id": 12,
+	          "issure_category": "sleep",
+	          "visit_count": 100,
+	          "patient_name": "zhangsan",
+	          "latest_interval_decide_date": 1439654400
+	        },
+	        {
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
+	          "patient_id": 1,
+	          "issure_id": 13,
+	          "issure_category": "mentality",
+	          "visit_count": 100,
+	          "patient_name": "zhangsan",
+	          "latest_interval_decide_date": 1439654400
+	        }
+	      ],
+	      "physiology": [
+	        {
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
+	          "patient_id": 1,
+	          "issure_id": 5,
+	          "issure_category": "bp",
+	          "visit_count": 100,
+	          "patient_name": "zhangsan",
+	          "latest_interval_decide_date": 1439654400
+	        },
+	        {
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
+	          "patient_id": 1,
+	          "issure_id": 6,
+	          "issure_category": "bs",
+	          "visit_count": 100,
+	          "patient_name": "zhangsan",
+	          "latest_interval_decide_date": 1439654400
+	        },
+	        {
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
+	          "patient_id": 1,
+	          "issure_id": 7,
+	          "issure_category": "bf",
+	          "visit_count": 100,
+	          "patient_name": "zhangsan",
+	          "latest_interval_decide_date": 1439654400
 	        }
 	      ],
 	      "habit": [
@@ -85,12 +167,21 @@ patient_id|true|string|病患id
 	          "visit_count": 1,
 	          "patient_name": "zhangsan",
 	          "latest_interval_decide_date": 1439481600
+	        },
+	        {
+	          "visit_interval": 7,
+	          "latest_visit_date": 1439654400,
+	          "patient_id": 1,
+	          "issure_id": 4,
+	          "issure_category": "weight",
+	          "visit_count": 100,
+	          "patient_name": "zhangsan",
+	          "latest_interval_decide_date": 1439654400
 	        }
 	      ]
 	    }
 	  }
 	}
-
 
 	失败
 			{
@@ -119,6 +210,7 @@ issures|list|管理内容列表
 ..visit_count|int|访问次数
 ..patient_id|int|病患id
 ..patient_name|string|病患姓名
+
 
 
 
