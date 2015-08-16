@@ -10,3 +10,4 @@
 
 >1 [获取病患列表](https://github.com/palfan/ncd_api/wiki/patient_list)    
 >2 [停止管理病患](https://github.com/palfan/ncd_api/wiki/patient_relieve)    
+>3 [预添加病患](https://github.com/palfan/ncd_api/wiki/patient_preadd)    
