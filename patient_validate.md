@@ -79,7 +79,7 @@ code|true|string|病患手机收到的验证码
 -------|------ | -------
 status  | string|响应状态标志，1为请求成功,-1为有异常
 is_exist|int|病患是否存在  1存在 0不存在
-patient|dict|病患如果存在才返回，病患的姓名和地址信息
+patient|dict|病患的姓名和地址信息
 .name|string|病患姓名
 .address|string|病患地址
 
