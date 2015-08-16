@@ -1,3 +1,3 @@
-* <www.baidu.com>
-* <www.baidu.com>
-* <www.baidu.com>
+* <https://github.com/palfan/ncd_api>
+* <https://github.com/palfan/ncd_api>
+* <https://github.com/palfan/ncd_api>
