@@ -1,3 +1,4 @@
-* <https://github.com/palfan/ncd_api/wiki/%E6%B3%A8%E5%86%8C>
-* <https://github.com/palfan/ncd_api/wiki/%E6%B3%A8%E5%86%8C>
-* <https://github.com/palfan/ncd_api/wiki/%E6%B3%A8%E5%86%8C>
+* 账户API
+
+>1 [注册](https://github.com/palfan/ncd_api/wiki/register)
+>2 [登录](https://github.com/palfan/ncd_api/wiki/login)
