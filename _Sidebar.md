@@ -7,4 +7,5 @@
 
 
 * 病患API
->4 [获取病患列表](https://github.com/palfan/ncd_api/wiki/patient_list)    
+
+>1 [获取病患列表](https://github.com/palfan/ncd_api/wiki/patient_list)    
