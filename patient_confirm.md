@@ -23,6 +23,7 @@
 -------|------ | -------|------
 token  | true | string|token
 phone|true|string|病患手机号
+id_number|true|string|病患身份证号
 
 
 
@@ -59,7 +60,6 @@ phone|true|string|病患手机号
 字段名  |类型  |说明  
 -------|------ | -------
 status  | string|响应状态标志，1为请求成功,-1为有异常
-
 
 
 
