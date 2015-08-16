@@ -12,3 +12,4 @@
 >2 [停止管理病患](https://github.com/palfan/ncd_api/wiki/patient_relieve)    
 >3 [预添加病患](https://github.com/palfan/ncd_api/wiki/patient_preadd)    
 >4 [确定管理病患](https://github.com/palfan/ncd_api/wiki/patient_confirm)    
+>5 [验证病患手机验证码](https://github.com/palfan/ncd_api/wiki/patient_validate)    
