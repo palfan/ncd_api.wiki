@@ -5,5 +5,5 @@
 >具体看各分类API    
 >请求实例：    
 
-	http://10.2.7.5:8888/api/account/register/
+	http://10.2.7.5:8000/api/account/register/
 	
