@@ -1,4 +1,5 @@
-* 首页    
+* 首页
+    
 >1 [Home](https://github.com/palfan/ncd_api/wiki/home)     
 
 * 账户API
