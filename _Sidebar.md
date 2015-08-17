@@ -1,3 +1,6 @@
+* 首页    
+>1 [Home](https://github.com/palfan/ncd_api/wiki/home)     
+
 * 账户API
 
 >1 [注册](https://github.com/palfan/ncd_api/wiki/register)  
