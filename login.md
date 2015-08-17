@@ -52,7 +52,8 @@ passwd   | true | string|密码
 字段名  |类型  |说明  
 -------|------ | -------
 status  | string|响应状态标志，1为请求成功,-1为有异常
-data   | dict| token
+data   | dict| 响应返回数据
+.token|string|token
 
 
 
