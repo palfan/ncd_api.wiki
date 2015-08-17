@@ -1,4 +1,4 @@
-## api/account/passwd
+## api/account/passwd/modify
 
 
 ###  功能说明
@@ -22,15 +22,15 @@
 字段名  |是否必须  |类型  |说明 
 -------|------ | -------|------
 phone|true|string|手机号
-passwd|true|string|密码
-code|true|string|验证码
+old_passwd|true|string|旧密码
+new_passwd|true|string|新证码
 
 
 
 
 ### 请求实例
 
-	{"phone":"18810603152","passwd":"20161", "code":"fewlag"}
+	{"phone":"18810603152","old_passwd":"201613", "new_passwd":"fewlag"}
 
 
 
@@ -60,6 +60,7 @@ code|true|string|验证码
 字段名  |类型  |说明  
 -------|------ | -------
 status  | string|响应状态标志，1为请求成功,-1为有异常
+
 
 
 
