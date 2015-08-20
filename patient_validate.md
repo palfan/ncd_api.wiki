@@ -1,4 +1,4 @@
-## api/patient/validate
+## api/patient/validate/
 
 
 ###  功能说明
