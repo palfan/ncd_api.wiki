@@ -1,4 +1,4 @@
-## api/patient/confirm
+## api/patient/confirm/
 
 
 ###  功能说明
