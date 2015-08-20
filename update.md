@@ -1,4 +1,4 @@
-## api/account/update
+## api/account/update/
 
 
 ###  功能说明
