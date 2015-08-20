@@ -1,4 +1,4 @@
-## api/account/passwd/forget
+## api/account/passwd/forget/
 
 
 ###  功能说明
