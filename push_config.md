@@ -1,4 +1,4 @@
-## api/account/patient/push_config
+## api/account/patient/push_config/
 
 
 ###  功能说明
