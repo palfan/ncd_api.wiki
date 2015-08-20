@@ -1,4 +1,4 @@
-## api/account/register
+## api/account/register/
 
 
 ###  功能说明
