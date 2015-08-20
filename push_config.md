@@ -21,7 +21,7 @@
 
 字段名  |是否必须  |类型  |说明 
 -------|------ | -------|------
-token|是|string|token
+token|true|string|token
 patient_id|true|string|病患id
 can_phone_push|true|int|是否可手机短信推送
 can_app_push|true|int|是否可app推送
