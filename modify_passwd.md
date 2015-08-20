@@ -1,4 +1,4 @@
-## api/account/passwd/modify
+## api/account/passwd/modify/
 
 
 ###  功能说明
