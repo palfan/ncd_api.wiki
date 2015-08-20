@@ -1,4 +1,4 @@
-## api/patient/list
+## api/patient/list/
 
 
 ###  功能说明
