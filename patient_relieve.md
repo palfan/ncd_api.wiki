@@ -1,4 +1,4 @@
-## api/patient/relieve
+## api/patient/relieve/
 
 
 ###  功能说明
