@@ -42,7 +42,7 @@ passwd   | true | string|密码
   	"status": -1,
   	"data": {
     "error_code": -20105,
-    "error_msg": "user not exist"
+    "error_msg": "user not exist" 
   	}
 	}
 
