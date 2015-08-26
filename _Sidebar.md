@@ -8,7 +8,8 @@
 >2 [登录](https://github.com/palfan/ncd_api/wiki/login)    
 >3 [修改密码](https://github.com/palfan/ncd_api/wiki/modify_passwd)    
 >4 [忘记密码](https://github.com/palfan/ncd_api/wiki/forget_passwd)    
->5 [完善账户信息](https://github.com/palfan/ncd_api/wiki/update)    
+>5 [完善账户信息](https://github.com/palfan/ncd_api/wiki/update)   
+>6 [完善账户信息](https://github.com/palfan/ncd_api/wiki/update)     
 
 
 
