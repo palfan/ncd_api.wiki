@@ -29,6 +29,12 @@
 >1 [获取管理内容列表](https://github.com/palfan/ncd_api/wiki/issure_list)    
 
 
+* 体重管理API
+
+>1 [体重综述](https://github.com/palfan/ncd_api/wiki/weight_overview)    
+>2 [发布体重计划](https://github.com/palfan/ncd_api/wiki/weight_publish)    
+
+
 
 
 
