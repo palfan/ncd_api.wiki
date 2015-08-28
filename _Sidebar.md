@@ -35,7 +35,8 @@
 >2 [发布体重计划](https://github.com/palfan/ncd_api/wiki/weight_publish)    
 >3 [体重计划测试能否完成目标](https://github.com/palfan/ncd_api/wiki/weight_pretest)    
 >4 [最近的体重计划](https://github.com/palfan/ncd_api/wiki/weight_policy)    
-
+>5 [体重BMI总体评价](https://github.com/palfan/ncd_api/wiki/weight_general_assess)    
+>6 [体重round评价](https://github.com/palfan/ncd_api/wiki/weight_round_assess)    
 
 
 
