@@ -27,6 +27,7 @@
 * 管理内容API
 
 >1 [获取管理内容列表](https://github.com/palfan/ncd_api/wiki/issure_list)    
+>2 [获取管理内容计划列表](https://github.com/palfan/ncd_api/wiki/decide_history)    
 
 
 * 体重管理API
