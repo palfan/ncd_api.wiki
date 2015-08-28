@@ -38,9 +38,9 @@
 >5 [体重BMI总体评价](https://github.com/palfan/ncd_api/wiki/weight_general_assess)    
 >6 [体重round评价](https://github.com/palfan/ncd_api/wiki/weight_round_assess)    
 
+* 历史记录API
 
-
-
+>1 [增加体重记录](https://github.com/palfan/ncd_api/wiki/quota_weight_record)    
 
 
 
