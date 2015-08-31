@@ -96,8 +96,9 @@ patient_id  | true | string|病患id
 -------|------ | --------
 status  | string|响应状态标志，1为请求成功,-1为有异常
 data   | dict|data
-target|dict|减重目标 weight:目标值 diet_rate:饮食所占比例
-policy|dict|减重计划
+decision|dict|计划内容
+.target|dict|减重目标 weight:目标值 diet_rate:饮食所占比例
+.policy|dict|减重计划
 current_weight|string|当前体重
 general_assess|string|评价1  对BMI的总评价
 round_assess|string|评价2 对round中体重评价
