@@ -39,44 +39,46 @@ patient_id  | true | string|病患id
 	实例
 	
 	成功
-	{
-    "status": 1,
-    "data": {
-        "target": {
-            "diet_rate": "0.6",
-            "weight": "60"
-        },
-        "policy": {
-            "diet": {
-                "lunch": "3",
-                "dinner": "4",
-                "snack": "3",
-                "fat": "0.75"
-            },
-            "activity": {
-                "light": {
-                    "minutes_per_time": "20",
-                    "times": "5"
-                },
-                "normal": {
-                    "minutes_per_time": "20",
-                    "times": "5"
-                },
-                "intense": {
-                    "minutes_per_time": "20",
-                    "times": "5"
-                },
-                "acute": {
-                    "minutes_per_time": "20",
-                    "times": "5"
-                }
-            }
-        },
-        "current_weight": "71.2",
-        "round_assess": "round assess-----",
-        "general_assess": "underweight"
-    }
-}
+		{
+	  "status": 1,
+	  "data": {
+	    "decision": {
+	      "policy": {
+	        "diet": {
+	          "lunch": "3",
+	          "dinner": "4",
+	          "snack": "3",
+	          "fat": "0.75"
+	        },
+	        "activity": {
+	          "light": {
+	            "minutes_per_time": "20",
+	            "times": "5"
+	          },
+	          "normal": {
+	            "minutes_per_time": "20",
+	            "times": "5"
+	          },
+	          "intense": {
+	            "minutes_per_time": "20",
+	            "times": "5"
+	          },
+	          "acute": {
+	            "minutes_per_time": "20",
+	            "times": "5"
+	          }
+	        }
+	      },
+	      "target": {
+	        "diet_rate": "0.6",
+	        "weight": "60"
+	      }
+	    },
+	    "current_weight": "85",
+	    "round_assess": "round assess-----",
+	    "general_assess": "BMI指数为21.5, 健康身材,很棒哦~ 请注意保持"
+	  }
+	}
 
 	失败
 	{
@@ -99,3 +101,4 @@ policy|dict|减重计划
 current_weight|string|当前体重
 general_assess|string|评价1  对BMI的总评价
 round_assess|string|评价2 对round中体重评价
+
