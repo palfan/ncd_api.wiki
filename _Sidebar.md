@@ -42,6 +42,7 @@
 * 历史记录API
 
 >1 [增加各指标记录](https://github.com/palfan/ncd_api/wiki/quota_record)    
+>2 [查询各指标历史记录列表](https://github.com/palfan/ncd_api/wiki/quota_history)    
 
 
 
