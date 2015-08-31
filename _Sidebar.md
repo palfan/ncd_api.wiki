@@ -6,10 +6,11 @@
 
 >1 [注册](https://github.com/palfan/ncd_api/wiki/register)  
 >2 [登录](https://github.com/palfan/ncd_api/wiki/login)    
->3 [修改密码](https://github.com/palfan/ncd_api/wiki/modify_passwd)    
->4 [忘记密码](https://github.com/palfan/ncd_api/wiki/forget_passwd)    
->5 [完善账户信息](https://github.com/palfan/ncd_api/wiki/update)   
->6 [修改手机](https://github.com/palfan/ncd_api/wiki/modify_phone)     
+>3 [帐号详情](https://github.com/palfan/ncd_api/wiki/account_detail)    
+>4 [修改密码](https://github.com/palfan/ncd_api/wiki/modify_passwd)    
+>5 [忘记密码](https://github.com/palfan/ncd_api/wiki/forget_passwd)    
+>6 [完善账户信息](https://github.com/palfan/ncd_api/wiki/update)   
+>7 [修改手机](https://github.com/palfan/ncd_api/wiki/modify_phone)     
 
 
 
