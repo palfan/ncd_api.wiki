@@ -41,7 +41,7 @@
 
 * 历史记录API
 
->1 [增加体重记录](https://github.com/palfan/ncd_api/wiki/quota_weight_record)    
+>1 [增加各指标记录](https://github.com/palfan/ncd_api/wiki/quota_record)    
 
 
 
