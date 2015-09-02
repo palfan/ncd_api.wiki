@@ -39,36 +39,37 @@ patient_id  | true | string|病患id
 	实例
 	
 	成功
-		{
-	  "status": 1,
-	  "data": {
-	    "policy": {
-	      "diet": {
-	        "lunch": "3",
-	        "dinner": "4",
-	        "snack": "3",
-	        "fat": "0.75"
-	      },
-	      "activity": {
-	        "light": {
-	          "minutes_per_time": "20",
-	          "times": "5"
-	        },
-	        "normal": {
-	          "minutes_per_time": "20",
-	          "times": "5"
-	        },
-	        "intense": {
-	          "minutes_per_time": "20",
-	          "times": "5"
-	        },
-	        "acute": {
-	          "minutes_per_time": "20",
-	          "times": "5"
-	        }
-	      }
-	    }
-	  }
+	{
+    "status": 1,
+    "data": {
+        "policy": {
+            "diet": {
+                "lunch": "3",
+                "dinner": "4",
+                "snack": "3",
+                "fat": "0.75"
+            },
+            "activity": {
+                "light": {
+                    "minutes_per_time": "20",
+                    "times": "5"
+                },
+                "normal": {
+                    "minutes_per_time": "20",
+                    "times": "5"
+                },
+                "intense": {
+                    "minutes_per_time": "20",
+                    "times": "5"
+                },
+                "acute": {
+                    "minutes_per_time": "20",
+                    "times": "5"
+                }
+            }
+        },
+        "lws": "0.25-0.5"
+    }
 	}
 
 
@@ -79,6 +80,7 @@ patient_id  | true | string|病患id
 status  | string|响应状态标志，1为请求成功,-1为有异常
 data   | dict|data
 policy|dict|减重计划
+lws|string|建议每周减重速度(kg/week),即lose weight speed
 .diet|dict|饮食计划
 .activity|dict|运动计划
 .diet.lunch|string|午饭几成饱
