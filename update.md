@@ -28,6 +28,8 @@ birth | true | string |生日(时间戳整数)
 id_number|true|string|身份证号
 address|false|string|地址
 contact|false|string|其他联系方式
+weight|true|string|体重(kg)
+height|true|string|身高(cm)
 
 
 ### 请求实例
