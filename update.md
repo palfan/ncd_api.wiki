@@ -32,7 +32,17 @@ contact|false|string|其他联系方式
 
 ### 请求实例
 
-	{"token":"13e75f4f43da11e594114437e62d3a05", "name":"lisi", "gender":"1", "birth":"1439696911", "id_number":"412326198711060312", "address":"bj", "contact":"---"}
+	{
+     "token":"13e75f4f43da11e594114437e62d3a05",
+     "name":"lisi",
+     "gender":"1",
+     "birth":"1439696911",
+     "id_number":"412326198711060312",
+     "address":"bj",
+     "contact":"---",
+	 "weight":"110",
+	 "height":"184"
+	}
 
 
 
