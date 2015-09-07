@@ -29,6 +29,8 @@ name|true|string|病患姓名
 gender|true|int|性别 1男 2女
 birth|true|string|生日
 address|false|string|地址
+weight|true|string|体重(kg)
+height|true|string|身高(cm)
 
 
 
@@ -42,7 +44,9 @@ address|false|string|地址
 	    "name": "wangwu",
 	    "gender": "1",
 	    "birth": "1440151417",
-	    "address": "bjs"
+	    "address": "bjs",
+		"weight": "66.5",
+		"height": "187"
 	}	
 
 
