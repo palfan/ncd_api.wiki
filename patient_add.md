@@ -34,7 +34,16 @@ address|false|string|地址
 
 ### 请求实例
 
-	{"token":"13e75f4f43da11e594114437e62d3a05","appellation":"sid", "id_number":"44090119840325427X", "phone":"13077777777", "name":"wangwu", "gender":"1", "birth":"1440151417", "address":"bjs"}
+	{
+	    "token": "13e75f4f43da11e594114437e62d3a05",
+	    "appellation": "sid",
+	    "id_number": "44090119840325427X",
+	    "phone": "13077777777",
+	    "name": "wangwu",
+	    "gender": "1",
+	    "birth": "1440151417",
+	    "address": "bjs"
+	}	
 
 
 
@@ -64,14 +73,5 @@ address|false|string|地址
 字段名  |类型  |说明  
 -------|------ | -------
 status  | string|响应状态标志，1为请求成功,-1为有异常
-
-
-
-
-
-
-
-
-
 
 
