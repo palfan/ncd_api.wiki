@@ -21,7 +21,7 @@
 
 字段名  |是否必须  |类型  |说明 
 -------|------ | -------|------
-phone|true|string|手机号
+token|true|string|token
 old_passwd|true|string|旧密码
 new_passwd|true|string|新证码
 
@@ -30,8 +30,11 @@ new_passwd|true|string|新证码
 
 ### 请求实例
 
-	{"phone":"18810603152","old_passwd":"201613", "new_passwd":"fewlag"}
-
+	{
+		"token":"1579de40548511e5a5184437e62d3a05",
+	    "old_passwd":"2016911",
+	    "new_passwd":"201691"   
+ 	}
 
 
 ### 返回结果
@@ -60,15 +63,5 @@ new_passwd|true|string|新证码
 字段名  |类型  |说明  
 -------|------ | -------
 status  | string|响应状态标志，1为请求成功,-1为有异常
-
-
-
-
-
-
-
-
-
-
 
 
