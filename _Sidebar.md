@@ -40,10 +40,11 @@
 >5 [体重BMI总体评价](https://github.com/palfan/ncd_api/wiki/weight_general_assess)    
 >6 [体重round评价](https://github.com/palfan/ncd_api/wiki/weight_round_assess)    
 
-* 历史记录API
+* 指标历史记录API
 
 >1 [增加各指标记录](https://github.com/palfan/ncd_api/wiki/quota_record)    
 >2 [查询各指标历史记录列表](https://github.com/palfan/ncd_api/wiki/quota_history)    
+>3 [健康指标汇总](https://github.com/palfan/ncd_api/wiki/quota_summary)   
 
 
 
