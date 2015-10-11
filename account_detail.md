@@ -63,7 +63,7 @@ data   | dict|data
 ..name|string|姓名
 ..other_contact|string|其他联系方式
 ..phone|long|手机号
-..gender|int|性别 0为女 1为男
+..gender|int|性别 1男 2女
 ..is_exp_user|int|是否为快速体验用户 0为否 1为是
 ..id_number|string|身份证号
 ..create_time|long|创建日期时间戳
