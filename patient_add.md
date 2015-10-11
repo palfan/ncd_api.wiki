@@ -3,7 +3,7 @@
 
 ###  功能说明
 
-> 真正添加用户
+> 真正添加病患
 
 
 ### 支持格式
@@ -18,10 +18,14 @@
 > 是
 
 ### 请求参数
+两种情况：
+
+1 病患不存在
 
 字段名  |是否必须  |类型  |说明 
 -------|------ | -------|------
 token  | true | string|token
+code|true|string|发到病患手机的验证码
 phone|true|string|病患手机号
 id_number|true|string|病患身份证号
 appellation|true|string|称呼 可选self, sid, friend, dp, other,分别代表自己,亲属,朋友,医患,其他
@@ -37,17 +41,28 @@ height|true|string|身高(cm)
 ### 请求实例
 
 	{
-	    "token": "13e75f4f43da11e594114437e62d3a05",
-	    "appellation": "sid",
-	    "id_number": "44090119840325427X",
-	    "phone": "13077777777",
-	    "name": "wangwu",
-	    "gender": "1",
-	    "birth": "1440151417",
-	    "address": "bjs",
-		"weight": "66.5",
-		"height": "187"
-	}	
+	    "token":"90ec3ae1700b11e5a7464437e62d3a05",
+	    "phone":"18823118143",
+	    "code":"228178",
+	    "name":"lisi200",
+	    "appellation":"sib",
+	    "gender":"1",
+	    "birth":"1439696911",
+	    "id_number":"341300198809183529",
+	    "address":"sh",
+	    "weight":"110",
+	    "height":"182"
+ 	}
+
+
+2 病患已存在但不在管理之下
+
+
+字段名  |是否必须  |类型  |说明 
+-------|------ | -------|------
+token  | true | string|token
+code|true|string|发到病患手机的验证码
+appellation|true|string|称呼 可选self, sid, friend, dp, other,分别代表自己,亲属,朋友,医患,其他
 
 
 
@@ -58,7 +73,9 @@ height|true|string|身高(cm)
 	成功
 	{
 	  "status": 1,
-	  "data": {}
+	  "data": {
+	    "patient_id": 43
+	  }
 	}
 
 
@@ -77,5 +94,6 @@ height|true|string|身高(cm)
 字段名  |类型  |说明  
 -------|------ | -------
 status  | string|响应状态标志，1为请求成功,-1为有异常
+.patient_id| int|病患id
 
 
