@@ -3,7 +3,7 @@
 
 ###  功能说明
 
-> 预添加病患(对应界面上初步填写病患信息)
+> 预添加病患
 
 
 ### 支持格式
@@ -23,12 +23,17 @@
 -------|------ | -------|------
 token  | true | string|token
 id_number|true|string|病患身份证号
+phone|true|string|病患手机号
 
 
 
 ### 请求实例
 
-	{"token":"13e75f4f43da11e594114437e62d3a05", "id_number":"440901197709194316"}
+	{
+	    "token":"72b51130700311e598c24437e62d3a05",
+	    "phone":"18810603152",
+	    "id_number":"130528198105134881"
+ 	}
 
 
 
@@ -41,39 +46,45 @@ id_number|true|string|病患身份证号
 
 	
 		1 病患不存在
-			{
-	  "status": 1,
-	  "data": {
-	    "is_exist": 0
-	  }
-	}
+		{
+		  "status": 1,
+		  "data": {
+		    "code": "937519",
+		    "is_exist": 0
+		  }
+		}
 
 		2 病患存在并且在该用户的管理之下
+			{
+			  "status": 1,
+			  "data": {
+			    "under_manage": 1,
+			    "is_exist": 1
+			  }
+			}	
+
+		3 病患存在并且不在该用户的管理之下,则返回该病患信息和管理员列表
 		{
-	  "status": 1,
-	  "data": {
-	    "under_manage": 1,
-	    "is_exist": 1
-	  }
-	}		
-
-
-
-
-		3 病患存在并且不再该用户的管理之下,则返回该病患现在所有管理员
-		{
-	  "status": 1,
-	  "data": {
-	    "under_manage": 0,
-	    "managers": [
-	      {
-	        "role_name": "super",
-	        "account_name": "zhagnsan"
-	      }
-	    ],
-	    "is_exist": 1
-	  }
-	}
+		  "status": 1,
+		  "data": {
+		    "under_manage": 0,
+		    "patient": {
+		      "name": "lisi200",
+		      "gender": 1,
+		      "phone": 18810603153,
+		      "birth": 1439654400,
+		      "address": "sh"
+		    },
+		    "is_exist": 1,
+		    "code": "992566",
+		    "managers": [
+		      {
+		        "role_name": "super",
+		        "account_name": "lisi4"
+		      }
+		    ]
+		  }
+		}
 
 
 
@@ -94,15 +105,8 @@ id_number|true|string|病患身份证号
 -------|------ | -------
 status  | string|响应状态标志，1为请求成功,-1为有异常
 .is_exist|int|该病患是否已存在
-.under_manage|int|该病患是不是已经在用户的管理之下,可能没有该字段
-.managers|list|该病患的管理者列表,可能没有该字段
-
-
-
-
-
-
-
-
-
+.under_manage|int|该病患是否已经在用户的管理之下
+.managers|list|该病患的管理者列表
+.patient|dict|病患详情
+.code|string|发往病患手机的验证码,在正式环境中是不返回该字段的,前端应该直接取用户输入的,这里提供的原因是方便前端测试。
 
