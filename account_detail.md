@@ -41,17 +41,15 @@ token|true|string|token
 	  "status": 1,
 	  "data": {
 	    "detail": {
-	      "name": "lisi",
-	      "other_contact": null,
+	      "name": "lisi2",
+	      "other_contact": "",
 	      "phone": 18810603152,
-	      "passwd": "201691",
-	      "gender": 0,
+	      "gender": 1,
 	      "is_exp_user": 0,
 	      "id_number": "412326198711060312",
 	      "create_time": 1440152129,
 	      "birth": 1439654400,
-	      "address": "bj",
-	      "id": 4
+	      "address": "sh"
 	    }
 	  }
 	}
@@ -65,11 +63,9 @@ data   | dict|data
 ..name|string|姓名
 ..other_contact|string|其他联系方式
 ..phone|long|手机号
-..passwd|string|密码
 ..gender|int|性别 0为女 1为男
 ..is_exp_user|int|是否为快速体验用户 0为否 1为是
 ..id_number|string|身份证号
 ..create_time|long|创建日期时间戳
 ..birth|long|生日
 ..address|string|地址
-..id|int|account id
