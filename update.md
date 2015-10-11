@@ -23,7 +23,7 @@
 -------|------ | -------|------
 token  | true | string|token
 name   | true | string|姓名
-gender | true | string | 性别 1为男 0为女
+gender | true | string | 性别 1为男 2为女
 birth | true | string |生日(时间戳整数)
 id_number|true|string|身份证号
 address|false|string|地址
