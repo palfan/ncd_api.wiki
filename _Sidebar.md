@@ -18,11 +18,9 @@
 
 >1 [获取病患列表](https://github.com/palfan/ncd_api/wiki/patient_list)    
 >2 [停止管理病患](https://github.com/palfan/ncd_api/wiki/patient_relieve)    
->3 [预添加病患](https://github.com/palfan/ncd_api/wiki/patient_preadd)    
->4 [确定管理病患](https://github.com/palfan/ncd_api/wiki/patient_confirm)    
->5 [验证病患手机验证码](https://github.com/palfan/ncd_api/wiki/patient_validate)    
->6 [真正添加病患](https://github.com/palfan/ncd_api/wiki/patient_add)    
->7 [修改病患推送方式](https://github.com/palfan/ncd_api/wiki/push_config)    
+>3 [预添加病患](https://github.com/palfan/ncd_api/wiki/patient_preadd)        
+>4 [真正添加病患](https://github.com/palfan/ncd_api/wiki/patient_add)    
+>5 [修改病患推送方式](https://github.com/palfan/ncd_api/wiki/push_config)    
 
 
 * 管理内容API
@@ -47,5 +45,6 @@
 >3 [健康指标汇总](https://github.com/palfan/ncd_api/wiki/quota_summary)   
 
 
-
+* 通用API 
+>1 [发送验证码](https://github.com/palfan/ncd_api/wiki/send_code)
 
