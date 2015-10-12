@@ -44,7 +44,6 @@
 >2 [查询各指标历史记录列表](https://github.com/palfan/ncd_api/wiki/quota_history)    
 >3 [健康指标汇总](https://github.com/palfan/ncd_api/wiki/quota_summary)   
 
+* 通用API
 
-* 通用API 
->1 [发送验证码](https://github.com/palfan/ncd_api/wiki/send_code)
-
+>1 [发送验证码](https://github.com/palfan/ncd_api/wiki/send_code)    
