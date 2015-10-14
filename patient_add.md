@@ -28,7 +28,7 @@ token  | true | string|token
 code|true|string|发到病患手机的验证码
 phone|true|string|病患手机号
 id_number|true|string|病患身份证号
-appellation|true|string|称呼 可选self, sid, friend, dp, other,分别代表自己,亲属,朋友,医患,其他
+appellation|true|string|称呼 可选self, sib, friend, dp, other,分别代表自己,亲属,朋友,医患,其他
 name|true|string|病患姓名
 gender|true|int|性别 1男 2女
 birth|true|string|生日
