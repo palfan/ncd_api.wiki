@@ -68,7 +68,8 @@ patient_id  | true | string|病患id
                 }
             }
         },
-        "lws": "0.25-0.5"
+        "lws": "0.25-0.5",
+        "current_weight": "66.2"
     }
 	}
 
