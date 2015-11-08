@@ -81,7 +81,8 @@ patient_id  | true | string|病患id
 status  | string|响应状态标志，1为请求成功,-1为有异常
 data   | dict|data
 policy|dict|减重计划
-lws|string|建议每周减重速度(kg/week),即lose weight speed
+lws|string|建议每周减重速度(kg/week),即lose weight speed    
+current_weight|string|当前体重    
 .diet|dict|饮食计划
 .activity|dict|运动计划
 .diet.lunch|string|午饭几成饱
