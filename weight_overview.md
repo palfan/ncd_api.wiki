@@ -71,7 +71,8 @@ patient_id  | true | string|病患id
 	      },
 	      "target": {
 	        "diet_rate": "0.6",
-	        "weight": "60"
+	        "weight": "60",
+                "offset": 6.2
 	      }
 	    },
 	    "current_weight": "85",
@@ -102,4 +103,3 @@ decision|dict|计划内容
 current_weight|string|当前体重
 general_assess|string|评价1  对BMI的总评价
 round_assess|string|评价2 对round中体重评价
-
