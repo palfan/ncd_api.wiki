@@ -39,6 +39,21 @@
 > [体重BMI总体评价](https://github.com/palfan/ncd_api/wiki/weight_general_assess)    
 > [体重round评价](https://github.com/palfan/ncd_api/wiki/weight_round_assess)    
 
+
+* 吸烟管理API
+
+> [吸烟档案初始化](https://github.com/palfan/ncd_api/wiki/smoke_init)    
+> [吸烟依赖性评估](https://github.com/palfan/ncd_api/wiki/smoke_assess)        
+> [发布吸烟计划](https://github.com/palfan/ncd_api/wiki/smoke_publish)  
+> [吸烟综述](https://github.com/palfan/ncd_api/wiki/smoke_overview)  
+> [吸烟管理(对应打卡页面)](https://github.com/palfan/ncd_api/wiki/smoke_manage)    
+> [吸烟打卡](https://github.com/palfan/ncd_api/wiki/smoke_signin)    
+> [点赞](https://github.com/palfan/ncd_api/wiki/smoke_praise)    
+> [忏悔](https://github.com/palfan/ncd_api/wiki/smoke_confess)    
+> [抽一支烟(当为控烟时有效)](https://github.com/palfan/ncd_api/wiki/smoke_smoke)    
+> [吸烟统计](https://github.com/palfan/ncd_api/wiki/smoke_stat)    
+
+
 * 指标历史记录API
 
 > [增加各指标记录](https://github.com/palfan/ncd_api/wiki/quota_record)    
