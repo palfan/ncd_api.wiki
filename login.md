@@ -34,7 +34,8 @@ passwd   | true | string|密码
   	"status": 1,
   	"data": {
     	"token": "16e97180427611e5a54c4437e62d3a05",
-		"is_exp_user": false
+		"is_exp_user": 1,
+    "uid": 2
   	}
 	}
 
@@ -55,7 +56,9 @@ passwd   | true | string|密码
 status  | string|响应状态标志，1为请求成功,-1为有异常
 data   | dict| 响应返回数据
 .token|string|token
-.is_exp_user|boolean|是否是体验用户
+.is_exp_user|boolean|是否是体验用户    
+.uid|int|用户id
+
 
 
 
