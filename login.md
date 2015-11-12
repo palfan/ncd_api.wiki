@@ -35,7 +35,7 @@ passwd   | true | string|密码
   	"data": {
     	"token": "16e97180427611e5a54c4437e62d3a05",
 		"is_exp_user": 1,
-            "uid": 2
+        "uid": 2
   	}
 	}
 
