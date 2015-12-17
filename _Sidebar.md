@@ -54,6 +54,14 @@
 > [吸烟统计](https://github.com/palfan/ncd_api/wiki/smoke_stat)    
 
 
+* 身体活动管理API
+
+> [发布身体活动计划](https://github.com/palfan/ncd_api/wiki/act_publish)    
+> [身体活动综述](https://github.com/palfan/ncd_api/wiki/act_overview)        
+> [本日已运动千步当量](https://github.com/palfan/ncd_api/wiki/act_tddone)  
+> [录入身体活动记录](https://github.com/palfan/ncd_api/wiki/act_record)  
+> [身体活动管理历史](https://github.com/palfan/ncd_api/wiki/act_history)   
+
 * 指标历史记录API
 
 > [增加各指标记录](https://github.com/palfan/ncd_api/wiki/quota_record)    
