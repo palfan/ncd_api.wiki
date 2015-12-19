@@ -12,6 +12,7 @@
 > [忘记密码](https://github.com/palfan/ncd_api/wiki/forget_passwd)    
 > [完善账户信息](https://github.com/palfan/ncd_api/wiki/update)   
 > [修改手机](https://github.com/palfan/ncd_api/wiki/modify_phone)     
+> [根据uid查看详情](https://github.com/palfan/ncd_api/wiki/account_idetail)    
 
 
 
@@ -67,6 +68,11 @@
 > [增加各指标记录](https://github.com/palfan/ncd_api/wiki/quota_record)    
 > [查询各指标历史记录列表](https://github.com/palfan/ncd_api/wiki/quota_history)    
 > [健康指标汇总](https://github.com/palfan/ncd_api/wiki/quota_summary)   
+
+
+* 聊天相关API
+
+> [根据手机或名字查看联系人](https://github.com/palfan/ncd_api/wiki/chat_search)     
 
 * 通用API
 
