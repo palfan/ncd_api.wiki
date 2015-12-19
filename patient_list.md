@@ -85,7 +85,7 @@ patients   | list| 所管理的病患列表
 .role_name|string|用户对该病患的角色 super是关键管理员, common是普通管理员
 .is_self|boolean|该病患是不是用户本人 true是 false为否
 .patient_id|int|病患id
-.appellation_name|string|称呼 self:本人 sib:亲属 friend:朋友 dp:医患 other:其他
+.appellation_name|string|称呼 self, zu, fu, tong, wan,分别代表本人,祖,父,同,晚
 
 
 
