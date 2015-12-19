@@ -3,7 +3,7 @@
 
 ###  功能说明
 
-> 真正添加病患
+> 添加病患
 
 
 ### 支持格式
@@ -18,9 +18,6 @@
 > 是
 
 ### 请求参数
-两种情况：
-
-1 病患不存在
 
 字段名  |是否必须  |类型  |说明 
 -------|------ | -------|------
@@ -28,7 +25,7 @@ token  | true | string|token
 code|true|string|发到病患手机的验证码
 phone|true|string|病患手机号
 id_number|true|string|病患身份证号
-appellation|true|string|称呼 可选self, sib, friend, dp, other,分别代表自己,亲属,朋友,医患,其他
+appellation|true|string|称呼 可选self, zu, fu, tong, wan,分别代表祖,父,同,晚
 name|true|string|病患姓名
 gender|true|int|性别 1男 2女
 birth|true|string|生日
@@ -45,7 +42,7 @@ height|true|string|身高(cm)
 	    "phone":"18823118143",
 	    "code":"228178",
 	    "name":"lisi200",
-	    "appellation":"sib",
+	    "appellation":"zu",
 	    "gender":"1",
 	    "birth":"1439696911",
 	    "id_number":"341300198809183529",
@@ -53,18 +50,6 @@ height|true|string|身高(cm)
 	    "weight":"110",
 	    "height":"182"
  	}
-
-
-2 病患已存在但不在管理之下
-
-
-字段名  |是否必须  |类型  |说明 
--------|------ | -------|------
-token  | true | string|token
-code|true|string|发到病患手机的验证码
-appellation|true|string|称呼 可选self, sid, friend, dp, other,分别代表自己,亲属,朋友,医患,其他
-
-
 
 ### 返回结果
 
